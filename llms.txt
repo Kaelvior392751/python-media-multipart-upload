@@ -1,0 +1,19 @@
+# python-media-multipart-upload
+
+> Python creator-tool service that plans and completes multipart uploads for large media files.
+
+## What this repository proves
+
+User outcome: A typed Python workflow that hands a media worker a multipart plan and completes it with recorded ETags.
+Use case: creator-media-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.multipart.create`
+
+Infrai capabilities used: storage.bucket.create, storage.multipart.create, storage.multipart.presign_part, storage.multipart.complete
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_media_upload.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
